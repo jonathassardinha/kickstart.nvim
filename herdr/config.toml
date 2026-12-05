@@ -1,0 +1,22 @@
+onboarding = false
+
+[ui.toast]
+delivery = "terminal"
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[[keys.command]]
+key = "prefix+alt+c"
+type = "shell"
+command = "~/.config/herdr/scripts/dev-tabs.sh"
+description = "dev tabs: rename to nvim, add agent, terminal, server"
+
+[[keys.command]]
+key = "prefix+alt+r"
+type = "popup"
+command = "~/.config/herdr/scripts/running.sh"
+description = "list running commands across workspaces"
+width = "70%"
+height = "50%"
