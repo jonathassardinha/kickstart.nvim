@@ -5,7 +5,27 @@ delivery = "terminal"
 
 [theme]
 name = "terminal"
-auto_switch = false
+# auto_switch lets the [theme.custom.dark]/[theme.custom.light] tables below
+# follow Ghostty's Gruvbox Dark/Light switch (both modes stay on "terminal").
+auto_switch = true
+dark_name = "terminal"
+light_name = "terminal"
+
+# The "terminal" theme uses ANSI bright black (#928374 in Gruvbox) for row
+# highlights and as the selected-tab text color, which kills contrast.
+[theme.custom]
+accent = "lightblue"   # ANSI bright blue: #83a598 dark / #076678 light
+surface_dim = "black"  # selected-tab text: ANSI black = terminal background
+
+[theme.custom.dark]    # Gruvbox Dark bg1/bg2
+active_row_bg = "#3c3836"
+selection_bg = "#504945"
+surface1 = "#504945"
+
+[theme.custom.light]   # Gruvbox Light bg1/bg2
+active_row_bg = "#ebdbb2"
+selection_bg = "#d5c4a1"
+surface1 = "#d5c4a1"
 
 [[keys.command]]
 key = "prefix+alt+c"
@@ -20,3 +40,6 @@ command = "~/.config/herdr/scripts/running.sh"
 description = "list running commands across workspaces"
 width = "70%"
 height = "50%"
+
+[ui]
+status_indicators = "symbols"
